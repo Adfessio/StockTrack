@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "694790763132",
+    "project_id": "stocktrack-4dc0e",
+    "storage_bucket": "stocktrack-4dc0e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:694790763132:android:c00f4076f5b43b1e900ff9",
+        "android_client_info": {
+          "package_name": "com.tuempresa.stocktrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCb5LnWUAVumYLa0yvPcPZzcV7ZNqwcxi0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
